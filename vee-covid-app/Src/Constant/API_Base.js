@@ -33,9 +33,9 @@ export default class API_Base {
     //Bucket Details Production
     static BUCKETNAME = "prodanadhanam";
     static REGION = "ap-south-1";
-    static ACCESS_KEY = "";
-    static SECRET_KEY = "";
-    static AWSUrl = "";
+    static ACCESS_KEY = "AKIAU3B6YW7QWH5UGFCM";
+    static SECRET_KEY = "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";
+    static AWSUrl = "https://332991608801.signin.aws.amazon.com/console";
 
 }
 
